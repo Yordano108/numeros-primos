@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Números Primos</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4">
+    </script>
+    <link rel="shortcut icon" href="./pngwing.com.png" type="image/x-icon">
+    <style type="text/tailwindcss">
+        @import "tailwindcss"; 
+    </style>
+</head>
+
+<body
+    class="bg-gradient-to-b from-[#49111c] via-[#a9927d] to-[#49111c] flex items-center justify-center min-h-screen font-sans p-4">
+
+    <div
+        class="bg-[#49111c]/85 backdrop-blur-md p-8 rounded-4xl shadow-2xl w-full max-w-[90vw] md:max-w-xl border-4 border-[#a9927d]">
+
+        <h2 class="text-3xl font-bold text-[#a9927d] mb-6 text-center">
+            Verificador de Números Primos
+        </h2>
+
+        <form onsubmit="event.preventDefault(); procesarPrimo();" class="space-y-6">
+            <div>
+                <label class="block text-[10px] font-bold uppercase text-[#a9927d] mb-2 ml-1 tracking-widest">Número
+                    (Entre 2 y 99)</label>
+                <input type="number" id="numero" min="2" max="99" required
+                    class="w-full p-4 bg-black/30 rounded-2xl border-3 border-[#a9927d]/20 focus:border-[#a9927d] outline-none transition-all text-[#a9927d] font-mono text-center text-3xl placeholder-[#a9927d]/50"
+                    placeholder="00">
+            </div>
+
+            <button type="submit"
+                class="w-full bg-[#a9927d] hover:bg-[#a9927d]/80 text-[#49111c] font-black py-5 rounded-2xl transition-all active:scale-95 shadow-[0_10px_25px_rgba(169,146,125,0.3)] tracking-wide text-md">
+                Comprobar
+            </button>
+        </form>
+
+        <div id="box"
+            class="mt-8 p-6 rounded-3xl bg-black/20 border border-white/5 min-h-[120px] flex flex-col items-center justify-center transition-all duration-500">
+            <p id="resultado" class="text-white/60 font-bold text-center">
+            </p>
+        </div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
